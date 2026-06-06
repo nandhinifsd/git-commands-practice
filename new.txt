@@ -1,0 +1,3 @@
+My content added
+file staged 
+file changed first change
